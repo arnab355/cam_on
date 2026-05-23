@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "561969125710",
+    "project_id": "camon-eb68b",
+    "storage_bucket": "camon-eb68b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561969125710:android:744e293c0e9e03339ea61f",
+        "android_client_info": {
+          "package_name": "com.example.cam_on"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLwrUcKRFTcFdY7wpoqO_jPtt0nnxkML8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
